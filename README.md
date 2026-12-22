@@ -12,7 +12,7 @@
 ![works on](https://img.shields.io/badge/works%20on-every%20machine-2496ED?logo=docker&logoColor=white)
 ![powered by](https://img.shields.io/badge/powered%20by-coffee-6F4E37?logo=buymeacoffee&logoColor=white)
 
-**Senior Staff/Principal Software Engineer**
+**Senior Product Engineer (Full-Stack)**
 
 Backend, frontend, testing, DevOps & architecture — "Full Stack" for me means taking responsibility for the whole journey, from understanding the business problem to running software and learning from user feedback. Just like the technical components, the team needs to communicate well — because software development is a team sport!
 
