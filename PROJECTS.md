@@ -1,7 +1,6 @@
 # Current open source projects
 
-Check out my new interactive tutorial about Google's `Agent Development Kit (ADK)`
-[https://github.com/lukas-zech-software/kleinanzeigen-agent]
+Check out my spec-driven, multi-agent AI engineering portfolio project [https://github.com/lukas-zech-software/everlast-lm
 
 
 # Antique code samples
