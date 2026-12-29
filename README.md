@@ -19,10 +19,8 @@ Backend, frontend, testing, DevOps & architecture — "Full Stack" for me means 
 I've been building software professionally since **2010**, across freelance projects, startups (including my own) and engineering teams. I enjoy solving technical problems hands-on, sharing knowledge and making development easier for the people around me. Leadership, mentoring and a good developer experience are part of that work.
 
 > "Helping people turn ideas into solutions"
----
 
-## :octocat:New open source project!
-> Check out my new spec-driven, multi-agent AI engineering experiment [https://github.com/lukas-zech-software/everlast-lm]
+**See how I work in my [Proof-of-Craft Portfolio Project](https://lukas-zech-software.github.io/everlast-lm/)**
 
 ---
 
@@ -41,9 +39,11 @@ I've been building software professionally since **2010**, across freelance proj
 
 ## 🤖 What I'm Working On
 
-I'm exploring how **coding agents and AI-assisted knowledge bases** can make everyday engineering better. That includes clear architecture context, code reviews, automated tests and guardrails — AI-generated code should meet the same standards as everything else we ship.
+I'm exploring how **coding agents** can improve everyday engineering and enables a holistic approach to software development - combining product ownership and technical expertise. That includes clear architecture context, code reviews, automated tests,  guardrails and evals — AI-generated code should meet the same standards as everything else we ship.
+> To find out more, visit my new spec-driven, multi-agent AI engineering portfolio project [https://github.com/lukas-zech-software/everlast-lm]
 
-In my current role at Xamena, I use **OpenKnowledge** to document business processes and support technical decisions. I also built a personal knowledge base that connects my documented experience and references with job requirements to create tailored applications. Yes, there's a little bit of AI engineering behind this profile, too.
+
+I use **OpenKnowledge AI-assisted knowledge bases*** to document business processes, support technical decisions and support interdisciplinary knowledge sharing throughout the whole company.. 
 
 ---
 
