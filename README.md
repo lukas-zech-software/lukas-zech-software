@@ -14,9 +14,12 @@
 
 **Senior Product Engineer (Full-Stack)**
 
+I've been building software professionally since **2010**, across freelance projects, startups (including my own) and engineering teams. I enjoy solving technical problems hands-on, sharing knowledge and making development easier for the people around me. Leadership, mentoring and a good developer experience are part of that work.
+
 Backend, frontend, testing, DevOps & architecture — "Full Stack" for me means taking responsibility for the whole journey, from understanding the business problem to running software and learning from user feedback. Just like the technical components, the team needs to communicate well — because software development is a team sport!
 
-I've been building software professionally since **2010**, across freelance projects, startups (including my own) and engineering teams. I enjoy solving technical problems hands-on, sharing knowledge and making development easier for the people around me. Leadership, mentoring and a good developer experience are part of that work.
+Combining deep technical expertise with founding experience drives me to deliver the best solution to the customer instead of solving the next Jira ticket. 
+
 
 > "Helping people turn ideas into solutions"
 
