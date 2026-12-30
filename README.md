@@ -36,7 +36,7 @@ Combining deep technical expertise with founding experience drives me to deliver
 - **Startup Co-Founder**: Co-founded Alliado and built its software and cloud infrastructure, from the business use case to day-to-day operation.
 - **Helping Teams Grow**: Shaped engineering practices as Head of Engineering at become.1, with a focus on quality, shared understanding and constructive communication.
 - **Better Tools, Better Feedback**: Introduced an Nx monorepo, shared TypeScript contracts, automated quality checks and AI-assisted development workflows at b.sure.
-- **From Process to Knowledge**: As Head of IT at an energy company, mapped the business processes, turned them into a versioned knowledge base that people can query with AI and set the data protection and compliance rules.
+- **From Process to Knowledge**: As Head of IT at the holding company of a corporate group in the German B2B energy market, mapped the business processes, turned them into a versioned knowledge base that people can query with AI and set the data protection and compliance rules.
 
 
 ---
