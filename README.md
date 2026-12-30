@@ -23,7 +23,7 @@ Combining deep technical expertise with founding experience drives me to deliver
 
 > "Helping people turn ideas into solutions"
 
-**See how I work in my [Proof-of-Craft Portfolio Project](https://lukas-zech-software.github.io/everlast-lm/)**
+**See how I work in my [Proof-of-Craft Portfolio Project](https://lukas-zech-software.github.io/everlast-lm/)** or read the [short version of my career](https://lukas-zech-software.github.io/everlast-lm/about/).
 
 ---
 
@@ -31,22 +31,23 @@ Combining deep technical expertise with founding experience drives me to deliver
 
 - **Early Interest**: Built small programs and tools during my school years.
 - **Solid Foundation**: Completed vocational training as a *Computer Science Expert - Software Development (IHK)*.
-- **Growing with a Unicorn**: Worked as a developer at CHECK24 while it became one of the first german Unicorns.
+- **Growing with a Unicorn**: Worked as a developer at CHECK24 while it became one of the first German unicorns.
 - **Diverse Experience**: Worked as a freelancer across SaaS, e-commerce and industrial IoT — from cloud platforms to embedded Linux devices.
 - **Startup Co-Founder**: Co-founded Alliado and built its software and cloud infrastructure, from the business use case to day-to-day operation.
 - **Helping Teams Grow**: Shaped engineering practices as Head of Engineering at become.1, with a focus on quality, shared understanding and constructive communication.
 - **Better Tools, Better Feedback**: Introduced an Nx monorepo, shared TypeScript contracts, automated quality checks and AI-assisted development workflows at b.sure.
+- **From Process to Knowledge**: As Head of IT at the holding company of a corporate group in the German B2B energy market, mapped the business processes, turned them into a versioned knowledge base that people can query with AI and set the data protection and compliance rules.
 
 
 ---
 
 ## 🤖 What I'm Working On
 
-I'm exploring how **coding agents** can improve everyday engineering and enables a holistic approach to software development - combining product ownership and technical expertise. That includes clear architecture context, code reviews, automated tests,  guardrails and evals — AI-generated code should meet the same standards as everything else we ship.
-> To find out more, visit my new spec-driven, multi-agent AI engineering portfolio project [https://github.com/lukas-zech-software/everlast-lm]
+I'm exploring how **coding agents** can improve everyday engineering and enable a holistic approach to software development, combining product ownership and technical expertise. That includes clear architecture context, code reviews, automated tests, guardrails and evals — AI-generated code should meet the same standards as everything else we ship.
+> To find out more, visit my new spec-driven, multi-agent AI engineering portfolio project [everlast-lm](https://github.com/lukas-zech-software/everlast-lm).
 
 
-I use **OpenKnowledge AI-assisted knowledge bases*** to document business processes, support technical decisions and support interdisciplinary knowledge sharing throughout the whole company.. 
+I use **AI-assisted knowledge bases with OpenKnowledge** to document business processes, support technical decisions and share knowledge across disciplines.
 
 ---
 
@@ -113,7 +114,7 @@ Coding agents for analysis, implementation, refactoring, tests and documentation
 
 I've contributed to **DefinitelyTyped**, **InversifyJS** and **node-lmdb**. A few of my own projects and older showcases:
 
-- [kleinanzeigen-agent - a interactive coding tutorial about Agentic Development Kit (ADK)  for devs with hands-on mentality](https://github.com/lukas-zech-software/kleinanzeigen-agent.git)
+- [kleinanzeigen-agent - an interactive coding tutorial about the Agent Development Kit (ADK) for devs with a hands-on mentality](https://github.com/lukas-zech-software/kleinanzeigen-agent.git)
 - [node_pt8005 — Logger for serial data from PeakTech PT8005](https://github.com/lukas-zech-software/node_pt8005)
 - [IoT Showcase — Some of my earlier work](https://github.com/lukas-zech-software/rpi-nest-api)
 - [Cloud Showcase — Some of my earlier work](https://github.com/lukas-zech-software/pwa-ddd-showcase)
